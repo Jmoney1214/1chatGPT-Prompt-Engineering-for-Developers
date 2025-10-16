@@ -1,0 +1,98 @@
+{
+  "store_name": "Premium Liquor Store",
+  "store_info": {
+    "location": "Downtown",
+    "address": "123 Main St, Your City, State 12345",
+    "phone": "(555) 123-4567",
+    "website": "https://yourstore.com",
+    "specialties": ["Premium Wine", "Craft Whiskey", "Local Craft Beer", "Rare Spirits"],
+    "hours": "Mon-Sat 9AM-10PM, Sun 12PM-8PM",
+    "unique_selling_points": [
+      "Curated selection of premium spirits",
+      "Expert wine recommendations",
+      "Local craft beer specialists",
+      "Competitive prices"
+    ]
+  },
+  "platforms": {
+    "facebook": {
+      "enabled": true,
+      "page_id": "YOUR_FACEBOOK_PAGE_ID",
+      "access_token": "YOUR_FACEBOOK_ACCESS_TOKEN",
+      "app_id": "YOUR_FACEBOOK_APP_ID",
+      "app_secret": "YOUR_FACEBOOK_APP_SECRET"
+    },
+    "instagram": {
+      "enabled": true,
+      "account_id": "YOUR_INSTAGRAM_ACCOUNT_ID",
+      "access_token": "YOUR_INSTAGRAM_ACCESS_TOKEN"
+    },
+    "twitter": {
+      "enabled": true,
+      "api_key": "YOUR_TWITTER_API_KEY",
+      "api_secret": "YOUR_TWITTER_API_SECRET",
+      "access_token": "YOUR_TWITTER_ACCESS_TOKEN",
+      "access_token_secret": "YOUR_TWITTER_ACCESS_TOKEN_SECRET",
+      "bearer_token": "YOUR_TWITTER_BEARER_TOKEN"
+    }
+  },
+  "posting_schedule": {
+    "daily_posts": 3,
+    "optimal_times": ["09:00", "14:00", "18:00"],
+    "days_active": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"],
+    "content_rotation": {
+      "monday": "educational",
+      "tuesday": "promotion",
+      "wednesday": "educational",
+      "thursday": "promotion", 
+      "friday": "seasonal",
+      "saturday": "promotion",
+      "sunday": "community"
+    }
+  },
+  "content_settings": {
+    "hashtags": {
+      "wine": ["#Wine", "#WineLovers", "#Sommelier", "#WineTasting", "#LocalWine"],
+      "whiskey": ["#Whiskey", "#Bourbon", "#Scotch", "#PremiumSpirits", "#WhiskeyTasting"],
+      "beer": ["#CraftBeer", "#LocalBeer", "#BeerLovers", "#Brewery", "#HappyHour"],
+      "general": ["#Liquor", "#Spirits", "#LocalBusiness", "#PremiumQuality"]
+    },
+    "promotional_discounts": [10, 15, 20, 25],
+    "seasonal_events": {
+      "new_year": "December 15 - January 15",
+      "valentines": "February 1 - February 14", 
+      "st_patricks": "March 1 - March 17",
+      "summer": "June 1 - August 31",
+      "halloween": "October 15 - October 31",
+      "thanksgiving": "November 15 - November 30",
+      "christmas": "December 1 - December 25"
+    }
+  },
+  "analytics": {
+    "track_engagement": true,
+    "report_frequency": "weekly",
+    "metrics_to_track": ["likes", "shares", "comments", "reach", "clicks"],
+    "goal_metrics": {
+      "weekly_reach": 1000,
+      "engagement_rate": 5.0,
+      "new_followers": 50
+    }
+  },
+  "automation_rules": {
+    "auto_respond": {
+      "enabled": true,
+      "response_delay_minutes": 30,
+      "business_hours_only": true
+    },
+    "content_approval": {
+      "required": false,
+      "approval_email": "manager@yourstore.com"
+    },
+    "inventory_integration": {
+      "enabled": false,
+      "inventory_api_endpoint": "",
+      "auto_promote_new_products": true,
+      "low_stock_alerts": true
+    }
+  }
+}
